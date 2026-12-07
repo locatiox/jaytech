@@ -1,0 +1,40 @@
+
+.admin-body{background:#f5efe5;color:#171614;min-height:100vh}
+.admin-nav{position:relative;background:#101010}
+.admin-back,.owner-access{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#c9a45c;text-decoration:none}
+.owner-access{margin-right:24px}
+.admin-main{width:min(1180px,92%);margin:0 auto;padding:70px 0 100px}
+.admin-heading{margin-bottom:38px}
+.admin-heading h1{font:clamp(2.8rem,6vw,5rem) 'Playfair Display',serif;margin:10px 0}
+.admin-heading h1 em{color:#a27c3e}
+.admin-heading>p:last-child,.admin-muted{color:#716b61;line-height:1.6}
+.admin-panel{background:#fffdf9;border:1px solid #e5dccd;padding:clamp(22px,4vw,42px);margin:24px 0;box-shadow:0 18px 55px #21180b0c}
+.admin-panel h2{font:2rem 'Playfair Display',serif;margin:0 0 8px}
+.admin-form{display:grid;gap:16px;margin-top:24px}
+.admin-form label{display:grid;gap:7px;font-size:.85rem;font-weight:600}
+.admin-form input:not([type=checkbox]),.admin-form select,.admin-form textarea{width:100%;padding:13px 14px;border:1px solid #d8cdbb;background:#fff;color:#171614;font:inherit;border-radius:0}
+.admin-form input:focus,.admin-form select:focus,.admin-form textarea:focus{outline:2px solid #c9a45c;outline-offset:1px}
+.admin-form input[type=file]{padding:10px}
+.admin-form .gold-button{border:0;cursor:pointer;min-height:48px}
+.admin-status{min-height:20px;font-size:.88rem;color:#785b28}
+.hidden{display:none!important}
+.dashboard-top,.list-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.admin-columns{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);gap:38px;margin-top:28px}
+.product-form{margin-top:0;align-content:start}
+.product-form h3,.list-heading h3{font:1.5rem 'Playfair Display',serif;margin:0 0 4px}
+.outline-button{background:transparent;border:1px solid #bba77f;padding:12px 16px;color:#27231c;letter-spacing:.08em;font-size:.72rem;cursor:pointer}
+.available-check{display:flex!important;align-items:center;gap:10px}
+.available-check input{width:17px;height:17px;accent-color:#9c793f}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.small{font-size:.78rem;margin:-8px 0 0}
+.admin-products{display:grid;gap:12px;margin-top:18px}
+.admin-product{display:grid;grid-template-columns:82px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px;border:1px solid #e8dfd2;background:#fff}
+.admin-product img{width:82px;height:90px;object-fit:cover;background:#eee}
+.admin-product h4{margin:0 0 5px;font-size:.98rem}
+.admin-product p{margin:3px 0;color:#716b61;font-size:.8rem;line-height:1.4}
+.admin-product-actions{display:grid;gap:7px}
+.admin-product-actions button{font-size:.68rem;padding:8px 10px}
+.status-pill{display:inline-block;font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:#6d552b;background:#f3ead9;padding:4px 7px;margin-top:5px}
+@media(max-width:800px){.admin-columns{grid-template-columns:1fr}.admin-main{padding-top:45px}.dashboard-top{align-items:flex-start}.admin-product{grid-template-columns:66px minmax(0,1fr)}.admin-product img{width:66px;height:78px}.admin-product-actions{grid-column:2;display:flex;flex-wrap:wrap}}
+
+.admin-orders{display:grid;gap:15px;margin-top:20px}.order-filter-label{display:grid;gap:7px;max-width:280px;margin-top:20px;font-size:.85rem}.order-filter-label select,.admin-order-controls select{padding:11px;border:1px solid #d8cdbb;background:#fff;font:inherit}.admin-order{border:1px solid #e8dfd2;background:#fff;padding:18px;margin-top:12px}.admin-order-top,.admin-order-controls{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.admin-order-top p{font-size:.78rem;color:#81796e}.admin-order-customer{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-size:.84rem}.admin-order-controls{justify-content:flex-start;border-top:1px solid #eee7dd;padding-top:15px;margin-top:15px}.admin-order-controls label{display:grid;gap:6px;font-size:.8rem}.admin-order-controls .gold-button{border:0;padding:12px;cursor:pointer}@media(max-width:650px){.admin-order-customer{grid-template-columns:1fr}}

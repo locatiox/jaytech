@@ -1,0 +1,68 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101010">
+
+  <title>My Orders | Nerika Beauty & Hair</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="orders.css">
+  <link rel="stylesheet" href="premium.css">
+</head>
+
+<body>
+  <div class="announcement">
+    NERIKA BEAUTY & HAIR ✦ YOUR ACCOUNT
+  </div>
+
+  <header class="navbar admin-nav">
+    <a href="shop.html" class="logo">
+      NERIKA<span>.</span>
+      <small>BEAUTY & HAIR</small>
+    </a>
+
+    <a href="shop.html#shop">CONTINUE SHOPPING</a>
+
+    <button class="account-signout" id="account-signout">
+      SIGN OUT
+    </button>
+  </header>
+
+  <main class="orders-main">
+    <section class="admin-heading">
+      <p class="eyebrow">YOUR NERIKA ACCOUNT</p>
+      <h1>My <em>orders.</em></h1>
+      <p>Track your purchases and collection updates.</p>
+    </section>
+
+    <section class="orders-panel">
+      <div class="orders-toolbar">
+        <div>
+          <h2>Order history</h2>
+          <p id="account-email" class="admin-muted"></p>
+        </div>
+
+        <button class="outline-button" id="refresh-orders">
+          REFRESH
+        </button>
+      </div>
+
+      <div id="customer-orders" class="customer-orders">
+        <p class="admin-muted">Loading your orders…</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="shop-gate.js"></script>
+  <script src="account.js"></script>
+</body>
+</html>
