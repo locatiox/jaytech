@@ -96,7 +96,8 @@ footer p { color: rgba(255,255,255,.56); }
 .tabs { border-bottom-color: #ded5c8; }
 .tab { transition: color .2s ease, border-color .2s ease; }
 .auth-form { gap: 18px; }
-.auth-form input { min-height: 48px; border-radius: 2px; border-color: #dcd2c4; background: #fff; }
+.auth-form input { min-height: 48px; border-radius: 2px; border-color: #dcd2c4; background: #fff; color: #17130d; -webkit-text-fill-color: #17130d; caret-color: #8b6b35; opacity: 1; }
+.auth-form input::placeholder { color: #8b857c; -webkit-text-fill-color: #8b857c; opacity: 1; }
 .auth-form input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(197,164,106,.13); }
 .form-bottom { gap: 14px; flex-wrap: wrap; }
 .form-bottom a { color: #8b6b35; }
